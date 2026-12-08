@@ -215,7 +215,7 @@ publications:
     #   bibendum fringilla a eu lectus.
     papers:
       - title: "Efficient Error Amplification for Sorting and Orthogonal Vectors"
-        link: "webpage/assets/papers/KMR26.pdf"
+        link: "assets/papers/KMR26.pdf"
         authors: "Michal Koucký, Ian Mertz, and <b>Ninad Rajgopal</b>"
         conference: "Preprint 2026"
         
