@@ -214,10 +214,15 @@ publications:
     #   amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
     #   bibendum fringilla a eu lectus.
     papers:
+      - title: "Efficient Error Amplification for Sorting and Orthogonal Vectors"
+        # link: "#"
+        authors: "Michal Koucký, Ian Mertz, and <b>Ninad Rajgopal</b>"
+        conference: "Preprint (will be uploaded shortly)"
+        
       - title: "Frontier Space-Time Algorithms Using Only Full Memory"
         # link: "#"
         authors: "Petr Chmel, Aditi Dudeja, Michal Koucký, Ian Mertz, and <b>Ninad Rajgopal</b>"
-        conference: "Invited to the special issue of ACM ToCT (upcoming) <br /> CCC 2026."
+        conference: "ACM ToCT Special Issue (upcoming) <br /> CCC 2026."
         allLinks: 
           -  name: "ArXiv"
              url: "https://arxiv.org/abs/2602.21089"
